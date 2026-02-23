@@ -9,3 +9,8 @@
 </p>
 
 ---
+<h1 align="center">
+  <a href="https://notebooklm.google.com/notebook/62a7d12d-8a9c-44e4-8c50-bc3dd8fd51a8">
+    CLIQUE AQUI PARA ACESSAR O NOTEBOOKLM
+  </a>
+</h1>
